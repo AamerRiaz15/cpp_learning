@@ -1,26 +1,50 @@
-# Recursion
+# Recursive Factorial
 
 ## Overview
 
-This folder contains exercises that focus on recursion in C++.
+A C++ program that calculates the factorial of a number using recursion.
 
-Recursion is a programming technique where a function solves a problem by calling itself with a smaller or simpler version of the same problem. Recursive solutions continue until a base case is reached.
+The program demonstrates how a function can call itself to solve a problem by repeatedly reducing it into smaller versions of the same problem until a base case is reached.
 
-## Concepts Covered
+## Concepts Practised
 
-- Recursive functions
-- Base cases
-- Recursive calls
-- Function call stacks
+- Functions
+- Function calls
+- Recursion
 - Return values
-- Problem decomposition
+- Base cases
+- Mathematical calculations
 
-## Purpose
+## How It Works
 
-The goal of these exercises is to develop an understanding of how recursive functions work and how complex problems can be broken down into smaller subproblems.
+The factorial of a number is calculated using the formula:
 
-Recursion is commonly used in mathematics, searching, sorting, tree structures, and many algorithmic problems.
+n! = n × (n - 1)!
 
-## Exercises
+The recursive calls continue until the base case is reached:
 
-Individual exercise folders contain their own README files describing the problem, solution, and concepts practised.
+1! = 1
+
+At that point, the function begins returning values back through the chain of recursive calls until the final result is calculated.
+
+## Example
+
+Input:
+
+5
+
+Output:
+
+120
+
+Explanation:
+
+5 × 4 × 3 × 2 × 1 = 120
+
+## What I Learned
+
+- How recursive functions call themselves.
+- Why a base case is required to stop recursion.
+- How larger problems can be broken down into smaller subproblems.
+- How return values move back through a chain of recursive calls.
+- How recursion can be used to solve mathematical problems.
