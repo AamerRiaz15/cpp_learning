@@ -2,12 +2,12 @@
 #include "Savings_Account.h"
 
 Savings_Account::Savings_Account()
-    : Account{balance}, int_rate{0.0} {
-        std::cout << "Savings account base constructor called.\n";
+    : Account{}, int_rate{0.0} {
+        std::cout << "Savings account default constructor called.\n";
 }
 
 Savings_Account::Savings_Account(double amount, double int_rate) 
-    : Account{balance}, int_rate{int_rate} {
+    : Account{amount}, int_rate{int_rate} {
         std::cout << "Savings account multiple args constructor called.\n";
 }
 
